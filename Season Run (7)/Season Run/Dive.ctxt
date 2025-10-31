@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=Dive
+comment1.params=target
+comment1.target=void\ diveTowardsTarget(Player)
+numComments=2

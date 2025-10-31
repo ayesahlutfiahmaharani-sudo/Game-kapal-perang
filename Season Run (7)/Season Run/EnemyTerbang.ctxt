@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=EnemyTerbang
+comment1.params=speed\ scoreBoard
+comment1.target=EnemyTerbang(int,\ ScoreBoard)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=target
+comment3.target=void\ diveTowardsTarget(Player)
+comment4.params=
+comment4.target=void\ animateEnemy()
+numComments=5

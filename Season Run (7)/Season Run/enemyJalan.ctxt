@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=enemyJalan
+comment1.params=scoreBoard
+comment1.target=enemyJalan(ScoreBoard)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ moveEnemy()
+comment4.params=
+comment4.target=void\ startAnimation()
+comment5.params=
+comment5.target=void\ animateEnemy()
+numComments=6
